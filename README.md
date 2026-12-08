@@ -24,8 +24,8 @@ F1 Score,0.6059
 
 
 ## Project Structure
-├── app.py                     # Flask web application and RAG QA inference chain
-├── etl_pipeline.py            # Prefect/Dask ETL flow for sitemap scraping, PDF downloading, & preprocessing
+'''├── app.py                     # Flask web application and RAG QA inference chain'''
+'''├── etl_pipeline.py            # Prefect/Dask ETL flow for sitemap scraping, PDF downloading, & preprocessing'''
 ├── ingest_chromadb.py         # Document chunking and ChromaDB vector store ingestion script
 ├── url_mapping.json           # Maps local PDF filenames to original UNH / Google Drive source URLs
 ├── FAQ/
