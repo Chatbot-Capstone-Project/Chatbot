@@ -29,7 +29,7 @@ F1 Score,0.6059
 ```├── ingest_chromadb.py         # Document chunking and ChromaDB vector store ingestion script```
 ```├── url_mapping.json           # Maps local PDF filenames to original UNH / Google Drive source URLs```
 ```├── FAQ/
-│   └── MSDS_FAQ.csv           # Structured department FAQ dataset
+│   └── MSDS_FAQ.csv           # Structured department FAQ dataset```
 ```├── PDFs/                      # Directory for downloaded university handbooks, catalogs, and forms```
 ```├── chromaDB_client/           # Persistent ChromaDB vector store directory```
 ```├── model/
