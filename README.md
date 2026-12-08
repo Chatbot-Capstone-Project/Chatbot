@@ -61,7 +61,7 @@ import nltk
 nltk.download('punkt')
 nltk.download('stopwords')
 nltk.download('wordnet')
-```bash
+```
 
 ## Usage
 Step 1: Run the ETL & Vector Ingestion Pipeline
