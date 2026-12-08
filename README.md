@@ -18,10 +18,10 @@ A comparative evaluation was conducted between GPT-2 and Llama-2 on domain-speci
 | **F1 Score** | `0.6059` |
 
 ## Tech Stack
-* LLM & Orchestration: LangChain, llama-cpp-python (Llama-2-13B-Chat GGUF)
-* Vector Database & Embeddings: ChromaDB (PersistentClient), Sentence-Transformers (all-MiniLM-L6-v2)
-* ETL & Workflow Automation: Prefect, Dask (prefect-dask), BeautifulSoup4, pypdf, NLTK, Pandas
-* Web Framework: Flask
+* **LLM & Orchestration:** LangChain, llama-cpp-python (Llama-2-13B-Chat GGUF)
+* **Vector Database & Embeddings:** ChromaDB (PersistentClient), Sentence-Transformers (all-MiniLM-L6-v2)
+* **ETL & Workflow Automation:** Prefect, Dask (prefect-dask), BeautifulSoup4, pypdf, NLTK, Pandas
+* **Web Framework:** Flask
 
 
 ## Project Structure
