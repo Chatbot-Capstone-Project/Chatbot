@@ -69,14 +69,14 @@ python etl_pipeline.py
 
 # 2. Generate embeddings (all-MiniLM-L6-v2) and store chunks in ChromaDB
 python ingest_chromadb.py
-
+```
 
 Step 2: Start the Chatbot Web Application
 Launch the Flask server:
 
 ```bash
 python app.py
-
+```
 
 Open your browser and navigate to [http://127.0.0.1:5000/](http://127.0.0.1:5000/) to interact with the assistant.
 
