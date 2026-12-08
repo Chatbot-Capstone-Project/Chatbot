@@ -1,5 +1,5 @@
 # University of New Haven (UNH) MS Data Science AI Program Assistant
-An AI-powered Retrieval-Augmented Generation (RAG) chatbot designed for the Master of Science in Data Science (MSDS) department at the University of New Haven. This assistant provides 24/7 automated responses to prospective and current student inquiries—covering admissions, international student services, course registration, career development, and campus resources—reducing administrative workload for the program director.
+An AI-powered Retrieval-Augmented Generation (RAG) chatbot designed for the Master of Science in Data Science (MSDS) department at the University of New Haven. This assistant provides 24/7 automated responses to prospective and current student inquiries, covering admissions, international student services, course registration, career development, and campus resources, reducing administrative workload for the program director.
 
 ## Features & Architecture
 * Retrieval-Augmented Generation (RAG): Queries a local vector database to ground LLM responses in official university documents, handbooks, catalogs, and department FAQs.
