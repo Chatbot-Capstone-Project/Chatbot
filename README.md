@@ -24,18 +24,21 @@ F1 Score,0.6059
 
 
 ## Project Structure
-```├── app.py                     # Flask web application and RAG QA inference chain```
-```├── etl_pipeline.py            # Prefect/Dask ETL flow for sitemap scraping, PDF downloading, & preprocessing```
-```├── ingest_chromadb.py         # Document chunking and ChromaDB vector store ingestion script```
-```├── url_mapping.json           # Maps local PDF filenames to original UNH / Google Drive source URLs```
-```├── FAQ/
-│   └── MSDS_FAQ.csv           # Structured department FAQ dataset```
-```├── PDFs/                      # Directory for downloaded university handbooks, catalogs, and forms```
-```├── chromaDB_client/           # Persistent ChromaDB vector store directory```
-```├── model/
-│   └── llama-2-13b-chat.Q5_K_M.gguf  # Quantized Llama-2 model weights```
-```└── templates/
-    └── chat.html              # Frontend chat interface```
+```text
+├── app.py                              # Flask web server, SentenceQueue, and RAG QA chain
+├── etl_pipeline.py                     # Prefect / Dask flow for sitemap filtering, PDF download, & NLP preprocessing
+├── ingest_chromadb.py                  # PDF chunking and ChromaDB ingestion script
+├── url_mapping.json                    # Maps PDF filenames to original UNH / Google Drive source URLs
+├── FAQ/
+│   └── MSDS_FAQ.csv                    # Departmental FAQ dataset
+├── PDFs/                               # Downloaded university PDFs
+├── chromaDB_client/                    # Persistent ChromaDB storage directory
+├── model/
+│   └── llama-2-13b-chat.Q5_K_M.gguf   # Local quantized Llama-2 model file
+└── templates/
+    └── chat.html                       # Chat UI template
+```
+
 
 ## Setup & Installation
 1. Prerequisites
