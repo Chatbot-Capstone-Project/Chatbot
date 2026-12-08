@@ -49,21 +49,25 @@ A comparative evaluation was conducted between GPT-2 and Llama-2 on domain-speci
 2. Install Dependencies
 
 Bash
+```bash
 pip install flask langchain langchain-community llama-cpp-python chromadb sentence-transformers pypdf prefect prefect-dask beautifulsoup4 lxml pandas nltk requests
+```
 
 Download required NLTK corpora (used in text normalization/preprocessing):
 
 Python
+```bash
 import nltk
 nltk.download('punkt')
 nltk.download('stopwords')
 nltk.download('wordnet')
-
+```bash
 
 ## Usage
 Step 1: Run the ETL & Vector Ingestion Pipeline
 Update the local directory paths (db_path and folder_path) in your ingestion and app scripts if needed, then run the data pipeline to fetch documents and populate ChromaDB:
 
+Bash
 ```bash
 # 1. Scrape sitemap PDFs, load FAQs, and preprocess documents
 python etl_pipeline.py
@@ -75,6 +79,7 @@ python ingest_chromadb.py
 Step 2: Start the Chatbot Web Application
 Launch the Flask server:
 
+Bash
 ```bash
 python app.py
 ```
