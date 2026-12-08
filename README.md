@@ -24,7 +24,6 @@ F1 Score,0.6059
 
 
 ## Project Structure
-Plaintext
 ├── app.py                     # Flask web application and RAG QA inference chain
 ├── etl_pipeline.py            # Prefect/Dask ETL flow for sitemap scraping, PDF downloading, & preprocessing
 ├── ingest_chromadb.py         # Document chunking and ChromaDB vector store ingestion script
@@ -61,12 +60,13 @@ nltk.download('wordnet')
 Step 1: Run the ETL & Vector Ingestion Pipeline
 Update the local directory paths (db_path and folder_path) in your ingestion and app scripts if needed, then run the data pipeline to fetch documents and populate ChromaDB:
 
-Bash
+```bash
 # 1. Scrape sitemap PDFs, load FAQs, and preprocess documents
 python etl_pipeline.py
 
 # 2. Generate embeddings (all-MiniLM-L6-v2) and store chunks in ChromaDB
 python ingest_chromadb.py
+
 Step 2: Start the Chatbot Web Application
 Launch the Flask server:
 
