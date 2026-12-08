@@ -12,9 +12,10 @@ An AI-powered Retrieval-Augmented Generation (RAG) chatbot designed for the Mast
 ## Model Selection & Evaluation
 A comparative evaluation was conducted between GPT-2 and Llama-2 on domain-specific student Q&A pairs. Llama-2 was selected for deployment based on superior retrieval-augmented generation accuracy:
 
-Metric,Llama-2 Score
-Precision,0.8402
-F1 Score,0.6059
+| Metric | Llama-2 Score |
+| :--- | :---: |
+| **Precision** | `0.8402` |
+| **F1 Score** | `0.6059` |
 
 ## Tech Stack
 * LLM & Orchestration: LangChain, llama-cpp-python (Llama-2-13B-Chat GGUF)
